@@ -1,0 +1,311 @@
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #ffffff;
+  color: #000000;
+}
+
+header h1 {
+  font-size: 3.2rem;
+  font-weight: 900;
+  color: #000000;
+  text-transform: uppercase;
+  letter-spacing: -1px;
+}
+
+header p {
+  font-size: 1.2rem;
+  color: #333333;
+  font-weight: 300;
+}
+
+#carouselOfertas {
+  background-color: #f0f0f0;
+  border-radius: 0.5rem;
+  overflow: hidden;
+}
+
+.carousel-item img {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  max-height: 500px;
+  width: auto;
+  object-fit: cover;
+}
+
+@media (max-width: 768px) {
+  .carousel-item img {
+    max-height: 300px;
+  }
+}
+
+.carousel-caption {
+  background-color: rgba(0, 0, 0, 0.8);
+  padding: 2rem;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  text-align: left;
+}
+
+.carousel-caption h5,
+.carousel-caption p {
+  color: #ffffff;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin: 0;
+  font-weight: 700;
+  text-shadow: none;
+}
+
+.input-group input {
+  border-radius: 0.375rem 0 0 0.375rem;
+}
+
+.input-group .btn {
+  border-radius: 0 0.375rem 0.375rem 0;
+}
+
+nav[aria-label="Filtros por categoría"] .btn {
+  font-weight: 500;
+  padding: 0.5rem 1.25rem;
+}
+
+
+.beneficios-pasos {
+  background: #f8f9fa; 
+}
+
+.beneficios-pasos .card {
+  transition: all 0.3s ease;
+  border-radius: 10px;
+}
+
+.beneficios-pasos .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.beneficios-pasos h2 {
+  font-family: 'Montserrat', sans-serif;
+  letter-spacing: 1px;
+}
+
+.beneficios-pasos ul li,
+.beneficios-pasos ol li {
+  line-height: 1.6;
+}
+
+.beneficios-pasos strong {
+  color: #212529;
+}
+
+.beneficios-pasos i {
+  font-size: 1.1rem;
+}
+
+.lista-pasos {
+  counter-reset: pasos;
+  list-style: none;
+  padding-left: 0;
+}
+
+.lista-pasos > li {
+  position: relative;
+  padding-left: 40px;
+}
+
+.lista-pasos > li::before {
+  counter-increment: pasos;
+  content: counter(pasos);
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 28px;
+  height: 28px;
+  background-color: #198754; 
+  color: #fff;
+  border-radius: 50%;
+  font-weight: 600;
+  text-align: center;
+  line-height: 28px;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.lista-pasos strong {
+  color: #212529;
+  font-size: 1.05rem;
+}
+
+
+.sublista {
+  list-style-type: disc;
+  margin-left: 1.8rem;
+  color: #6c757d;
+  font-size: 0.95rem;
+}
+
+.sublista li {
+  margin-bottom: 4px;
+}
+
+.card {
+  border: none;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 0;
+  background-color: #ffffff;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+.card-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.card-text {
+  font-size: 1rem;
+  color: #333333;
+  line-height: 1.6;
+}
+
+.card-img-top {
+  border: none;
+  padding: 0;
+  border-radius: 0;
+}
+
+.btn-primary {
+  background-color: #000000;
+  border: none;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 12px 30px;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #333333;
+  transform: translateY(-2px);
+}
+
+.table th,
+.table td {
+  vertical-align: middle;
+}
+
+.table thead th {
+  background-color: #343a40;
+  color: #fff;
+}
+
+.table tfoot td {
+  font-style: italic;
+  background-color: #e9ecef;
+}
+
+
+ul, ol {
+  margin-left: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+ul li, ol li {
+  margin-bottom: 0.5rem;
+}
+
+ul ul, ol ol {
+  margin-top: 0.25rem;
+  margin-left: 1rem;
+}
+
+.text-primary {
+  color: #007bff;
+}
+
+.text-success {
+  color: #28a745;
+}
+
+section[aria-label="Beneficios y pasos"] {
+  text-align: center;
+}
+
+section[aria-label="Beneficios y pasos"] h5 {
+  margin-bottom: 1rem;
+}
+
+section[aria-label="Beneficios y pasos"] ul,
+section[aria-label="Beneficios y pasos"] ol {
+  text-align: left;
+  display: inline-block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.beneficios-pasos h5 {
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.beneficios-pasos ul,
+.beneficios-pasos ol {
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.beneficios-pasos ul ul,
+.beneficios-pasos ol ol {
+  font-size: 0.95rem;
+  margin-top: 0.5rem;
+}
+
+.beneficios-pasos li {
+  margin-bottom: 0.75rem;
+}
+
+/* Responsive ajustes */
+@media (max-width: 768px) {
+  .beneficios-pasos .col-md-6 {
+    margin-bottom: 2rem;
+  }
+}
+.cuadro-info {
+  background-color: #ffffff;
+  border: 1px solid #dee2e6;
+  border-radius: 0.75rem;
+}
+
+.cuadro-info h5 {
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.cuadro-info ul,
+.cuadro-info ol {
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.cuadro-info ul ul,
+.cuadro-info ol ol {
+  font-size: 0.95rem;
+  margin-top: 0.5rem;
+}
+
+.cuadro-info li {
+  margin-bottom: 0.75rem;
+}
+
+
+@media (max-width: 768px) {
+  .cuadro-info .col-md-6 {
+    margin-bottom: 2rem;
+  }
+}

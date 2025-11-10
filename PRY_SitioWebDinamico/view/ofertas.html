@@ -1,0 +1,217 @@
+<!-- Bootstrap 5 -->
+<link href="/vendor/bootstrap-5.0.2-dist/css/bootstrap.min.css" rel="stylesheet" />
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="./public/font/fontawesome-free-6.7.2-web/css/all.css" />
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css?family=Montserrat:400,700" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css?family=Roboto+Slab:400,100,300,700" rel="stylesheet" />
+
+<!-- Estilos personalizados -->
+<link href="../vendor/templade/css/styles.css" rel=" stylesheet" />
+
+<body>
+
+  <header class="bg-light py-5 text-center">
+    <div class="container py-5">
+      <h1 class="text-uppercase fw-bold">Ofertas Especiales</h1>
+      <p class="lead text-muted">Aprovecha nuestros descuentos exclusivos en productos seleccionados.</p>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section aria-label="Ofertas destacadas" class="mb-5 py-lg-0">
+      <div id="carouselOfertas" class="carousel slide w-100" data-bs-ride="carousel">
+        <div class="carousel-inner text-center">
+
+
+          <div class="carousel-item active">
+            <img src="../public/img/img1.jpg" class="d-block mx-auto w-25" alt="Oferta 1">
+            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+              <h5>Descuento 30%</h5>
+              <p>Solo por tiempo limitado</p>
+            </div>
+          </div>
+
+
+          <div class="carousel-item">
+            <img src="../public/img/img2.jpg" class="d-block mx-auto w-25" alt="Oferta 2">
+            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+              <h5>A mitad de precio</h5>
+              <p>Comodidad y estilo para entrenar</p>
+            </div>
+          </div>
+
+
+          <div class="carousel-item">
+            <img src="../public/img/img3.jpg" class="d-block mx-auto w-25" alt="Oferta 3">
+            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+              <h5>2x1 en estas prendas</h5>
+              <p>Hasta agotar stock</p>
+            </div>
+          </div>
+
+        </div>
+
+
+        <button class="carousel-control-prev bg-dark bg-opacity-10 p-1" type="button" data-bs-target="#carouselOfertas"
+          data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Anterior</span>
+        </button>
+        <button class="carousel-control-next bg-dark bg-opacity-10 p-1" type="button" data-bs-target="#carouselOfertas"
+          data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Siguiente</span>
+        </button>
+
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#carouselOfertas" data-bs-slide-to="0" class="active"
+            aria-current="true" aria-label="Slide 1"></button>
+          <button type="button" data-bs-target="#carouselOfertas" data-bs-slide-to="1" aria-label="Slide 2"></button>
+          <button type="button" data-bs-target="#carouselOfertas" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+      </div>
+    </section>
+
+    <section aria-label="Resumen de precios" class="mb-5 py-2">
+      <div class="col-lg-10 mx-auto py-lg-0">
+        <h4 class="text-center mb-3">Resumen de Ofertas</h4>
+        <div class="table-responsive">
+          <table class="table table-bordered text-center">
+            <thead class="table-dark">
+              <tr>
+                <th>Producto</th>
+                <th>Precio Regular</th>
+                <th>Descuento</th>
+                <th>Precio Final</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Sudadera Deportiva Bicolor Fila</td>
+                <td>$80</td>
+                <td>25%</td>
+                <td>$60</td>
+              </tr>
+              <tr>
+                <td>Short Deportivo para Hombre Unicolor Everlast</td>
+                <td>$65</td>
+                <td>20%</td>
+                <td>$52</td>
+              </tr>
+              <tr>
+                <td>Camiseta Deportiva para Mujer Unicolor Fila</td>
+                <td>$40</td>
+                <td>15%</td>
+                <td>$34</td>
+              </tr>
+            </tbody>
+            <tfoot class="table-light">
+              <tr>
+                <td colspan="4">Precios válidos hasta el 30 de noviembre</td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="beneficios-pasos py-5 bg-light" aria-label="Beneficios y pasos">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="text-uppercase fw-bold">Beneficios y Cómo Aprovechar nuestras Ofertas</h2>
+          <p class="text-muted">Descubre por qué comprar en <strong>AthletixPro</strong> es tu mejor opción</p>
+        </div>
+
+        <div class="row justify-content-center">
+          <div class="col-lg-10">
+            <div class="row g-4">
+
+            
+              <div class="col-md-6">
+                <div class="card border-0 shadow-sm h-100">
+                  <div class="card-body px-4 py-5">
+                    <h5 class="fw-bold text-primary text-center mb-4">
+                      <i class="fas fa-star me-2 text-warning"></i>Ventajas Principales
+                    </h5>
+                    <ul class="list-unstyled px-2 beneficios-lista">
+                      <li class="mb-4">
+                        <i class="fas fa-truck text-success me-2"></i>
+                        <strong>Envío gratuito</strong>
+                        <p class="text-muted small mb-1 ms-4">Aplica en compras mayores a $50</p>
+                        <p class="text-muted small mb-0 ms-4">Disponible en todo el Ecuador</p>
+                      </li>
+
+                      <li class="mb-4">
+                        <i class="fas fa-shield-alt text-info me-2"></i>
+                        <strong>Garantía extendida</strong>
+                        <p class="text-muted small mb-0 ms-4">Hasta 12 meses en productos seleccionados</p>
+                      </li>
+
+                      <li class="mb-3">
+                        <i class="fas fa-headset text-primary me-2"></i>
+                        <strong>Atención personalizada</strong>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-6">
+                <div class="card border-0 shadow-sm h-100">
+                  <div class="card-body px-4 py-5">
+                    <h5 class="fw-bold text-success text-center mb-4">
+                      <i class="fas fa-shopping-bag me-2 text-success"></i>Pasos para Aprovechar nuestras Ofertas
+                    </h5>
+
+                    <ol class="beneficios-ol px-3">
+                      <li class="mb-4">
+                        <div class="d-flex align-items-start">
+                          <i class="fas fa-search text-success me-3 mt-1"></i>
+                          <div>
+                            <strong>Explora nuestros productos</strong>
+                            <p class="text-muted small mb-1 ms-1">Elige tu talla</p>
+                            <p class="text-muted small mb-0 ms-1">Revisa tu estilo</p>
+                          </div>
+                        </div>
+                      </li>
+
+                      <li class="mb-4">
+                        <div class="d-flex align-items-start">
+                          <i class="fas fa-tshirt text-primary me-3 mt-1"></i>
+                          <div>
+                            <strong>Elige tu prenda favorita</strong>
+                            <p class="text-muted small mb-0 ms-1">Encuentra el estilo y talla que mejor se adapte a ti
+                            </p>
+                          </div>
+                        </div>
+                      </li>
+
+                      <li class="mb-3">
+                        <div class="d-flex align-items-start">
+                          <i class="fas fa-credit-card text-warning me-3 mt-1"></i>
+                          <div>
+                            <strong>Realiza tu compra</strong>
+                            <p class="text-muted small mb-0 ms-1">Disfuta de tu prenda </p>
+                          </div>
+                        </div>
+                      </li>
+                    </ol>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+  </main>
+
+</body>

@@ -1,0 +1,124 @@
+/* Theme overrides para color celeste */
+body {
+    background-color: var(--light-bg);
+}
+
+.card {
+    border: none;
+    background-color: var(--white);
+    box-shadow: 0 4px 12px rgba(79, 179, 232, 0.1);
+}
+
+.card:hover {
+    box-shadow: 0 8px 24px rgba(79, 179, 232, 0.2);
+}
+
+.card-title {
+    color: var(--primary-color);
+}
+
+/* Links */
+a {
+    color: var(--primary-color);
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: var(--primary-dark);
+}
+
+/* Botones */
+.btn-outline-primary {
+    border-color: var(--primary-color);
+    color: var(--primary-color);
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    color: var(--white);
+}
+
+/* Headers */
+h1, h2, h3, h4, h5, h6 {
+    color: var(--primary-dark);
+}
+
+/* Carousel */
+.carousel-caption {
+    background: linear-gradient(to top, var(--primary-color), transparent);
+}
+
+/* Badges */
+.badge-primary {
+    background-color: var(--primary-light);
+    color: var(--primary-dark);
+}
+
+/* Footer links */
+footer a {
+    color: var(--white) !important;
+}
+
+footer a:hover {
+    color: var(--light-bg) !important;
+}
+
+/* Product cards */
+.product-card::after {
+    background-color: var(--primary-color);
+}
+
+/* Price tags */
+.price {
+    color: var(--primary-color);
+}
+
+/* Category badges */
+.category-badge {
+    background-color: var(--primary-light);
+    color: var(--primary-dark);
+}
+
+/* Custom backgrounds */
+.bg-primary {
+    background-color: var(--primary-color) !important;
+}
+
+.bg-light {
+    background-color: var(--light-bg) !important;
+}
+
+/* Section headers */
+.section-header {
+    border-bottom: 3px solid var(--primary-color);
+    padding-bottom: 0.5rem;
+    margin-bottom: 2rem;
+}
+
+/* Navigation hover effects */
+.nav-link::after {
+    content: '';
+    display: block;
+    width: 0;
+    height: 2px;
+    background: var(--white);
+    transition: width .3s;
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+/* Custom form elements */
+.form-control:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 0.2rem rgba(79, 179, 232, 0.25);
+}
+
+/* Custom table styles */
+.table thead th {
+    background-color: var(--primary-color);
+    color: var(--white);
+    border-color: var(--primary-dark);
+}
